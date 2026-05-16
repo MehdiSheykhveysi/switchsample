@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Src/" />
+  <Folder Name="/Src/SadadSwitch/">
+    <Project Path="SadadSwitch.ApplicationService/SadadSwitch.ApplicationService.csproj" />
+    <Project Path="SadadSwitch.Domain/SadadSwitch.Domain.csproj" />
+    <Project Path="SadadSwitch.Infrastructure/SadadSwitch.Infrastructure.csproj" />
+    <Project Path="SadadSwitch.Server/SadadSwitch.Server.csproj" />
+  </Folder>
+  <Folder Name="/Src/SharedKernel/">
+    <Project Path="Sharedkernel.Common/Sharedkernel.Common.csproj" />
+    <Project Path="SharedKernel.infrastructure/SharedKernel.infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Src/TopUpService/">
+    <Project Path="TopUpService.ApplicationService/TopUpService.ApplicationService.csproj" />
+    <Project Path="TopUpService.Domain/TopUpService.Domain.csproj" />
+    <Project Path="TopUpService.Infrastrructure/TopUpService.Infrastrructure.csproj" />
+  </Folder>
+</Solution>
